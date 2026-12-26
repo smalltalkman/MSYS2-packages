@@ -1,22 +1,22 @@
 # Maintainer: Christoph Reiter <reiter.christoph@gmail.com>
 
 pkgname=autotools
-pkgver=2026.08.04
+pkgver=2026.12.27
 pkgrel=1
 pkgdesc="A meta package for the GNU autotools build system"
 arch=('any')
 license=('spdx:BSD-3-Clause')
 url="https://www.gnu.org/software/automake/manual/html_node/Autotools-Introduction.html"
+msys2_references=(
+  'internal'
+)
 depends=(
   'autoconf'
   'automake'
-  'gettext'
+  'gettext-tools'
   'libtool'
   'make'
   'pkgconf'
-)
-msys2_references=(
-  'internal'
 )
 source=('README.md')
 sha256sums=('de6ec37dee4875be8e2759dea340f6c1bbdc04457333dc666dcb81b00962a145')
